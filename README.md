@@ -23,6 +23,7 @@ Browse this list as a website with a full comparison table at [aiagentplatforms.
 
 Platforms that give an individual or a team persistent agents they can delegate work to through chat, a desktop, or a shared workspace.
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded. License: Apache-2.0. Hosting: self-hosted on your own Kubernetes cluster, deployed with Helm.
 - [Agent Zero](https://github.com/frdel/agent-zero) - Personal agent with a Linux desktop, browser, files, skills, and plugins. License: MIT. Hosting: self-hosted with Docker; desktop launcher available.
 - [Agenta](https://github.com/agenta-ai/agenta) - Workspace for building AI coworkers and automations through chat, sharing them with a team, and running them interactively or in the background. License: MIT core, separately licensed enterprise features. Hosting: self-hosted; hosted service available.
 - [Eigent](https://github.com/eigent-ai/eigent) - Desktop application for building and managing a workforce of agents that completes multi-step tasks. License: Apache-2.0. Hosting: local desktop.
