@@ -83,6 +83,7 @@ Platforms and runtimes for repeatable workflows, scheduled jobs, and event-drive
 Agents specialized in operating web browsers and automating tasks on websites.
 
 - [Browser Use](https://github.com/browser-use/browser-use) - Python library that lets agents control web browsers and automate online tasks. License: MIT. Hosting: self-hosted; vendor cloud available.
+- [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) - Chrome and Firefox extension that runs browser tasks in the user's own signed-in tabs, planned by a model running locally in the Off Grid AI Desktop app. License: AGPL-3.0, free to install; requires Off Grid AI Desktop Pro (paid). Hosting: local browser and desktop.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Browser automation platform that uses agents and computer vision to complete website workflows. License: AGPL-3.0. Hosting: self-hosted; vendor cloud available.
 
 ## Coding agents
