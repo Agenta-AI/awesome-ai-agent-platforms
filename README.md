@@ -25,6 +25,7 @@ Platforms that give an individual or a team persistent agents they can delegate 
 
 - [Agent Zero](https://github.com/frdel/agent-zero) - Personal agent with a Linux desktop, browser, files, skills, and plugins. License: MIT. Hosting: self-hosted with Docker; desktop launcher available.
 - [Agenta](https://github.com/agenta-ai/agenta) - Workspace for building AI coworkers and automations through chat, sharing them with a team, and running them interactively or in the background. License: MIT core, separately licensed enterprise features. Hosting: self-hosted; hosted service available.
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Platform where AI Experts build, run, and schedule workflows, with a visual builder for editing them. License: PolyForm Shield 1.0.0 (source-available) for the platform, MIT for the classic agent. Hosting: self-hosted; vendor cloud available.
 - [Eigent](https://github.com/eigent-ai/eigent) - Desktop application for building and managing a workforce of agents that completes multi-step tasks. License: Apache-2.0. Hosting: local desktop.
 - [General Input](https://www.generalinput.com) - Web application that turns everyday business processes into AI‑powered systems your whole team can understand, monitor, and share. License: proprietary. Hosting: vendor-hosted; managed on-prem deployment available.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Personal agent with memory, skills, tools, scheduled jobs, and messaging channels. License: MIT. Hosting: self-hosted; desktop application available.
@@ -43,7 +44,6 @@ Platforms that give an individual or a team persistent agents they can delegate 
 Frameworks and visual tools developers use to create, connect, run, and inspect agents.
 
 - [Agno](https://github.com/agno-agi/agno) - Python framework and runtime for building agents, serving them through an API, and managing them in a web interface. License: Apache-2.0. Hosting: self-hosted; vendor cloud available.
-- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Platform where AI Experts build, run, and schedule workflows, with a visual builder for editing them. License: PolyForm Shield 1.0.0 (source-available) for the platform, MIT for the classic agent. Hosting: self-hosted; vendor cloud available.
 - [CAMEL](https://github.com/camel-ai/camel) - Python framework for researching and building agents, multi-agent systems, tasks, and simulated environments. License: Apache-2.0. Hosting: library for self-managed applications.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Python framework for coordinating role-based agents and structured task flows. License: MIT. Hosting: self-hosted framework; vendor platform available.
 - [Dify](https://github.com/langgenius/dify) - Platform for building AI workflows, retrieval pipelines, and agentic applications with broad model support. License: Dify Open Source License (Apache-2.0 based, with conditions). Hosting: self-hosted; vendor cloud available.
