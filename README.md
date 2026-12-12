@@ -37,6 +37,7 @@ Platforms that give an individual or a team persistent agents they can delegate 
 - [OpenWorker](https://github.com/andrewyng/openworker) - Desktop coworker that completes everyday tasks across files, applications, and Slack. License: MIT. Hosting: local desktop.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce whose Commander coordinates specialist agents through one chat. License: MIT. Hosting: local desktop.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Control plane for assigning goals, roles, budgets, and work to teams of external agents. License: MIT. Hosting: self-hosted.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Workspace where teams assign tasks to agents that work from shared data tables, files, and knowledge, run durable workflows, and wait for human approval on selected actions. License: AGPL-3.0. Hosting: self-hosted with Docker; vendor-hosted available.
 
 ## Agent builders and frameworks
 
