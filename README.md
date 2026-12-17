@@ -37,6 +37,7 @@ Platforms that give an individual or a team persistent agents they can delegate 
 - [OpenWorker](https://github.com/andrewyng/openworker) - Desktop coworker that completes everyday tasks across files, applications, and Slack. License: MIT. Hosting: local desktop.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce whose Commander coordinates specialist agents through one chat. License: MIT. Hosting: local desktop.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Control plane for assigning goals, roles, budgets, and work to teams of external agents. License: MIT. Hosting: self-hosted.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first desktop AI agent platform whose bots work with files, the shell, a browser and desktop apps under per-bot permission controls. License: Apache-2.0. Hosting: local desktop.
 
 ## Agent builders and frameworks
 
