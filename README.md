@@ -56,6 +56,7 @@ Frameworks and visual tools developers use to create, connect, run, and inspect 
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Framework for building and coordinating agents across Python and .NET applications. License: MIT. Hosting: library for self-managed or cloud applications.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Python framework for agent and multi-agent workflows with tools, handoffs, guardrails, sessions, and tracing. License: MIT. Hosting: library for self-managed applications.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Typed Python agent framework with model portability, tools, and durable execution. License: MIT. Hosting: library for self-managed applications; vendor platform available.
+- [RocketRide](https://github.com/rocketride-org/rocketride-server) - Open source AI meta-harness with a C++ runtime, Python and TypeScript SDKs, a CLI and a built-in MCP server for building, testing and running AI agents and MCP tools in production with any model. License: MIT. Hosting: self-hosted; vendor cloud available.
 - [Sim](https://github.com/simstudioai/sim) - Collaborative visual workspace for building, deploying, and monitoring agents and workflows. License: Apache-2.0. Hosting: self-hosted; vendor cloud available.
 - [smolagents](https://github.com/huggingface/smolagents) - Compact Python library for agents that act through code or tool calls. License: Apache-2.0. Hosting: library for self-managed applications.
 
