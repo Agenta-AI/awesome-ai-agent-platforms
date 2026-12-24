@@ -37,6 +37,7 @@ Platforms that give an individual or a team persistent agents they can delegate 
 - [OpenWorker](https://github.com/andrewyng/openworker) - Desktop coworker that completes everyday tasks across files, applications, and Slack. License: MIT. Hosting: local desktop.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce whose Commander coordinates specialist agents through one chat. License: MIT. Hosting: local desktop.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Control plane for assigning goals, roles, budgets, and work to teams of external agents. License: MIT. Hosting: self-hosted.
+- [TinCan](https://tincan.rdskills-lab.com) - Free native Android app that runs personal AI agents with bring-your-own provider (OpenAI, Anthropic, Google, or custom endpoints), MCP tools, skills, sub-agents, and on-device OCR and background removal. License: proprietary. Hosting: on-device Android app; model supplied by the user.
 
 ## Agent builders and frameworks
 
