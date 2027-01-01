@@ -90,6 +90,7 @@ Agents specialized in operating web browsers and automating tasks on websites.
 Agents specialized in writing, editing, and shipping code.
 
 - [Aider](https://github.com/Aider-AI/aider) - Terminal-based AI pair programming tool for creating and editing codebases with many model providers. License: Apache-2.0. Hosting: runs locally in the terminal.
+- [Boat factory](https://github.com/zozo123/boat-factory) - Runs Codex or Claude Code to write patches in disposable VMs and tests each patch in two separate VMs before human approval. License: MIT. Hosting: CLI runs locally; agents run in boat.dev VMs.
 - [Cline](https://github.com/cline/cline) - Autonomous coding agent available as an IDE extension, CLI, and SDK. License: Apache-2.0. Hosting: runs locally in the IDE or terminal.
 - [Goose](https://github.com/block/goose) - Coding agent from Block that runs locally as a CLI or desktop application and extends beyond code tasks. License: Apache-2.0. Hosting: runs locally.
 - [Hotdog](https://github.com/devoidfury/hotdog) - Coding agent that runs straight from source on bun, no install step, fully auditable source, and extension system. License: MIT. Hosting: runs locally.
